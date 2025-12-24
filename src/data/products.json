@@ -1,0 +1,95 @@
+[
+  {
+    "id": 1,
+    "image": "/assets/images/thumbs/product-img1.png",
+    "title": "SaaS Dashboard Digital Products",
+    "author": "themepix",
+    "price": 120,
+    "prevPrice": 259,
+    "sales": 1200,
+    "rating": 5,
+    "ratingCount": 16,
+    "category": "site-template"
+  },
+  {
+    "id": 2,
+    "image": "/assets/images/thumbs/product-img2.png",
+    "title": "Another Great Digital Product",
+    "author": "creative-designs",
+    "price": 99,
+    "prevPrice": 199,
+    "sales": 850,
+    "rating": 4,
+    "ratingCount": 25,
+    "category": "wordpress"
+  },
+  {
+    "id": 3,
+    "image": "/assets/images/thumbs/product-img3.png",
+    "title": "UI Template for Mobile Apps",
+    "author": "app-gurus",
+    "price": 79,
+    "sales": 1500,
+    "rating": 5,
+    "ratingCount": 42,
+    "category": "ui-template"
+  },
+  {
+    "id": 4,
+    "image": "/assets/images/thumbs/product-img4.png",
+    "title": "E-commerce Website Template",
+    "author": "ecom-builders",
+    "price": 149,
+    "prevPrice": 299,
+    "sales": 950,
+    "rating": 4,
+    "ratingCount": 33,
+    "category": "ecommerce"
+  },
+  {
+    "id": 5,
+    "image": "/assets/images/thumbs/product-img5.png",
+    "title": "Marketing Agency Landing Page",
+    "author": "market-pros",
+    "price": 69,
+    "sales": 2200,
+    "rating": 5,
+    "ratingCount": 55,
+    "category": "marketing"
+  },
+  {
+    "id": 6,
+    "image": "/assets/images/thumbs/product-img6.png",
+    "title": "CMS Template for Blogs",
+    "author": "blog-masters",
+    "price": 59,
+    "prevPrice": 99,
+    "sales": 1800,
+    "rating": 4,
+    "ratingCount": 21,
+    "category": "cms-template"
+  },
+  {
+    "id": 7,
+    "image": "/assets/images/thumbs/product-img7.png",
+    "title": "Advanced WordPress Theme",
+    "author": "wp-experts",
+    "price": 199,
+    "sales": 500,
+    "rating": 5,
+    "ratingCount": 15,
+    "category": "wordpress"
+  },
+  {
+    "id": 8,
+    "image": "/assets/images/thumbs/product-img8.png",
+    "title": "Mobile App UI Kit",
+    "author": "ui-ux-pros",
+    "price": 89,
+    "prevPrice": 159,
+    "sales": 1100,
+    "rating": 4,
+    "ratingCount": 28,
+    "category": "ui-template"
+  }
+]

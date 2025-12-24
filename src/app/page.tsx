@@ -1,17 +1,22 @@
-import ArrivalOne from "@/components/ArrivalOne";
-import BannerOne from "@/components/BannerOne";
-import BecomeSellerOne from "@/components/BecomeSellerOne";
-import BlogOne from "@/components/BlogOne";
-import BrandSectionOne from "@/components/BrandSectionOne";
-import FeaturedAuthor from "@/components/FeaturedAuthor";
-import FeaturedOne from "@/components/FeaturedOne";
-import FooterOne from "@/components/FooterOne";
-import HeaderOne from "@/components/HeaderOne";
-import PerformanceAuthor from "@/components/PerformanceAuthor";
-import PopularOne from "@/components/PopularOne";
-import SaleOffer from "@/components/SaleOffer";
-import SellingOne from "@/components/SellingOne";
+import dynamic from "next/dynamic";
 import Preloader from "@/helper/Preloader";
+
+// Statically import components that are above the fold
+import SaleOffer from "@/components/SaleOffer";
+import HeaderOne from "@/components/HeaderOne";
+import BannerOne from "@/components/BannerOne";
+import PopularOne from "@/components/PopularOne";
+import ArrivalOne from "@/components/ArrivalOne";
+
+// Dynamically import components that are below the fold
+const FeaturedOne = dynamic(() => import("@/components/FeaturedOne"));
+const SellingOne = dynamic(() => import("@/components/SellingOne"));
+const FeaturedAuthor = dynamic(() => import("@/components/FeaturedAuthor"));
+const PerformanceAuthor = dynamic(() => import("@/components/PerformanceAuthor"));
+const BlogOne = dynamic(() => import("@/components/BlogOne"));
+const BecomeSellerOne = dynamic(() => import("@/components/BecomeSellerOne"));
+const BrandSectionOne = dynamic(() => import("@/components/BrandSectionOne"));
+const FooterOne = dynamic(() => import("@/components/FooterOne"));
 
 export const metadata = {
   title: "Digital Market Place NEXT Js Template",
